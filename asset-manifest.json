@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/HW-34-react/static/css/main.d3d563db.css",
+    "main.js": "/HW-34-react/static/js/main.52044b63.js",
+    "index.html": "/HW-34-react/index.html",
+    "main.d3d563db.css.map": "/HW-34-react/static/css/main.d3d563db.css.map",
+    "main.52044b63.js.map": "/HW-34-react/static/js/main.52044b63.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3d563db.css",
+    "static/js/main.52044b63.js"
+  ]
+}
